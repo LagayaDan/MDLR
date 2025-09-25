@@ -1,14 +1,79 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MDLR Logistic Services</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="dlogo.png">
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+
+  <!-- Sticky Header with Logo and Navbar -->
+  <header>
+    <div class="header-top">
+      <div class="logo-container">
+        <img src="hlogo.png" alt="MDLR Logo" class="header-logo">
+      </div>
+
+      <!-- Navbar -->
+      <nav id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn-primary header-btn">Get Started</a>
+
+      <!-- Dropdown button -->
+      <button class="nav-toggle">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Reliable Logistics Services</h1>
+    <p>Fast, secure, and efficient delivery solutions for your business.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-preview">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+      <div class="card">
+        <h3>Local Delivery</h3>
+        <p>Quick and safe delivery within the city or nearby regions.</p>
+      </div>
+      <div class="card">
+        <h3>Long-Distance Shipping</h3>
+        <p>Reliable transportation of goods across provinces and islands.</p>
+      </div>
+      <div class="card">
+        <h3>Warehousing</h3>
+        <p>Secure storage and inventory management for your products.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 MDLR Logistic Services. All rights reserved.
+  </footer>
+
+  <!-- AI Chatbot Component -->
+  <chat-bot></chat-bot>
+
+  <!-- Firebase and AI SDKs -->
+  <script type="module" src="/firebase/app-compat.js"></script>
+  <script type="module" src="/firebase/vertex-ai-compat.js"></script>
+  
+  <!-- Firebase Configuration -->
+  <script src="firebase-config.js"></script>
+
+  <!-- External JS -->
+  <script src="main.js"></script>
+  <script src="chatbot.js" type="module"></script>
+
 </body>
 </html>

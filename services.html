@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Services - MDLR Logistic Services</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="dlogo.png">
+</head>
+<body>
+
+  <!-- Sticky Header with Logo and Navbar -->
+  <header>
+    <div class="header-top">
+      <div class="logo-container">
+        <img src="hlogo.png" alt="MDLR Logo" class="header-logo">
+      </div>
+
+      <!-- Navbar -->
+      <nav id="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <a href="contact.html" class="btn-primary header-btn">Get Started</a>
+
+      <!-- Dropdown button -->
+      <button class="nav-toggle">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- Services Page Section -->
+  <section class="services-page">
+    <h2>Our Logistics Services</h2>
+    <div class="service-item">
+      <img src="https://storage.googleapis.com/maker-studio-project-assets-prod/C0ZTI4V508A/38473523-9c87-4340-9e63-e3801267425f" alt="Local Delivery Van">
+      <div class="service-item-content">
+        <h3>Local Delivery</h3>
+        <p>Our local delivery service ensures that your packages arrive quickly and safely within the city and surrounding areas. We use an optimized fleet of vehicles to guarantee same-day or next-day delivery, perfect for businesses and individuals who need reliable, fast service.</p>
+      </div>
+    </div>
+    <div class="service-item">
+      <img src="https://storage.googleapis.com/maker-studio-project-assets-prod/C0ZTI4V508A/e3e0e77a-2489-4b68-8097-903c734fb469" alt="Long-Distance Shipping Truck">
+      <div class="service-item-content">
+        <h3>Long-Distance Shipping</h3>
+        <p>We provide dependable long-distance shipping across provinces, islands, and even internationally. Our logistics network is designed for efficiency and security, ensuring your goods are tracked and handled with care from origin to destination.</p>
+      </div>
+    </div>
+    <div class="service-item">
+      <img src="https://storage.googleapis.com/maker-studio-project-assets-prod/C0ZTI4V508A/9510c431-7f99-4d6d-88b1-3870e8093158" alt="Warehouse with packages">
+      <div class="service-item-content">
+        <h3>Warehousing & Inventory</h3>
+        <p>Our secure, climate-controlled warehousing facilities are perfect for storing your products. We offer complete inventory management solutions, including real-time tracking, order fulfillment, and distribution, allowing you to scale your business with ease.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 MDLR Logistic Services. All rights reserved.
+  </footer>
+
+  <!-- AI Chatbot Component -->
+  <chat-bot></chat-bot>
+
+  <!-- Firebase and AI SDKs -->
+  <script type="module" src="/firebase/app-compat.js"></script>
+  <script type="module" src="/firebase/vertex-ai-compat.js"></script>
+  
+  <!-- Firebase Configuration -->
+  <script src="firebase-config.js"></script>
+
+  <!-- External JS -->
+  <script src="main.js"></script>
+  <script src="chatbot.js" type="module"></script>
+
+</body>
+</html>
